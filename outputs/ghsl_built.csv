@@ -1,0 +1,14 @@
+indicator,unit,Qianhaiwan,Liyumen,Futian,Shenzhen North,Hongshan,Chegongmiao,source,method
+circle_area_m2,m2,787698,787706,787892,787857,787847,787861,-,500 m 圆（UTM 50N 里画）转到 Mollweide 后的面积；下面各占比的分母
+circle_area_vs_pi_r2_pct,%,0.293,0.294,0.318,0.313,0.312,0.314,-,上一行相对 π·500² 的偏差
+cells_touched,count,100,101,102,101,103,100,-,与圆相交的 100 m 像元数
+nodata_cells,count,0,0,0,0,0,0,GHSL,圆内取 NoData 的像元数（面积、体积四个图层合计；NoData 不计入合计）
+built_surface_m2,m2,78901,178133,315792,244921,209223,219692,"JRC GHSL GHS-BUILT-S R2023A, epoch 2020, 100 m",Σ 像元建成面积 × 像元被圆覆盖的面积比例
+built_surface_share,ratio,0.1,0.226,0.401,0.311,0.266,0.279,"JRC GHSL GHS-BUILT-S R2023A, epoch 2020, 100 m",上一行 / 圆面积（相当于建筑密度）
+built_volume_m3,m3,386431,3182288,8301828,3429827,4105726,6839303,"JRC GHSL GHS-BUILT-V R2023A, epoch 2020, 100 m",Σ 像元建筑体积 × 像元被圆覆盖的面积比例
+mean_height_m,m,4.9,17.9,26.3,14.0,19.6,31.1,"JRC GHSL GHS-BUILT-S R2023A, epoch 2020, 100 m + JRC GHSL GHS-BUILT-V R2023A, epoch 2020, 100 m",建筑体积 / 建成面积
+anbh_2018_mean_m,m,4.9,17.9,26.3,14.0,19.6,31.1,"JRC GHSL GHS-BUILT-H ANBH R2023A, epoch 2018, 100 m",ANBH 按建成面积加权的平均（对照用；GHSL 的体积本身就是 ANBH × 面积）
+nres_surface_share,ratio,0.662,0.293,0.772,0.705,0.387,0.216,"JRC GHSL GHS-BUILT-S R2023A, epoch 2020, 100 m (NRES)",非居住建成面积 / 建成面积
+nres_volume_share,ratio,0.695,0.265,0.73,0.73,0.32,0.167,"JRC GHSL GHS-BUILT-V R2023A, epoch 2020, 100 m (NRES)",非居住建筑体积 / 建筑体积
+gfa_est_m2,m2,128810,1060763,2767276,1143276,1368575,2279768,"JRC GHSL GHS-BUILT-V R2023A, epoch 2020, 100 m",建筑体积 / 3.0 m（层高是假设，不是数据）
+far_gross_est,ratio,0.16,1.35,3.51,1.45,1.74,2.89,"JRC GHSL GHS-BUILT-V R2023A, epoch 2020, 100 m",上一行 / 圆面积（毛容积率，分母含道路、绿地、水面；依赖层高假设）

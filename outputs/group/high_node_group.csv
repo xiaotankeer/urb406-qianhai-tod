@@ -1,0 +1,2 @@
+case,stations,median_imbalance,max_imbalance,case_is_max,station_with_max,share_abs_below_10,network_rank1_station,network_rank1_imbalance,network_rank1_node_pct
+Qianhaiwan,36,7.4,90.6,False,红树湾南,52.8,红树湾南,90.6,96.9

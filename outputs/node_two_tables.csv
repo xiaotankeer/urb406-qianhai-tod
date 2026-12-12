@@ -1,0 +1,24 @@
+indicator,Qianhaiwan,Liyumen,Futian,Shenzhen North,Hongshan,Chegongmiao
+Z1 rail lines,3,1,3,3,2,4
+Z2 platforms / tracks,no data,no data,no data,no data,no data,no data
+Z3 train frequency (trains/hour),no data,no data,no data,no data,no data,no data
+Z4 average headway (min),"no data (news reports only, see CASE_STUDY Step 1)","no data (news reports only, see CASE_STUDY Step 1)","no data (news reports only, see CASE_STUDY Step 1)","no data (news reports only, see CASE_STUDY Step 1)","no data (news reports only, see CASE_STUDY Step 1)","no data (news reports only, see CASE_STUDY Step 1)"
+Z5 jobs reachable within 30 min,no data,no data,no data,no data,no data,no data
+Z5 substitute: stations within 5 stops,67,48,95,44,34,93
+Z5 substitute: stations within 10 stops,183,163,204,175,158,205
+Z6 daily ridership,no data,no data,no data,no data,no data,no data
+Z7 annual ridership growth,no data,no data,no data,no data,no data,no data
+Z8 peak-hour utilisation,no data,no data,no data,no data,no data,no data
+y1 end stations reachable by train (metro termini of the lines serving the station),6,2,8,6,4,8
+y1 which,大剧院 / 机场东 / 碧头 / 红岭南 / 罗湖 / 赤湾,机场东 / 罗湖,坪地六联 / 湾厦 / 溪涌 / 碧头 / 福保 / 红岭南 / 莲塘 / 赤湾,大剧院 / 松岗 / 牛湖 / 福田口岸 / 科学馆 / 赤湾,松岗 / 牛湖 / 福田口岸 / 科学馆,前湾 / 太安 / 文锦 / 机场东 / 深大丽湖 / 碧头 / 红岭南 / 罗湖
+y2 trains departing per day,no data,no data,no data,no data,no data,no data
+y3 stations reachable within 20 min,no data (no timetable),no data (no timetable),no data (no timetable),no data (no timetable),no data (no timetable),no data (no timetable)
+"y4 end stations reachable by bus (distinct from/to names, lower bound)",7,6,6,11,3,19
+y4 bus route relations without from/to tags,1,1,1,0,0,0
+y5 buses departing per day,no data,no data,no data,no data,no data,no data
+"y6 distance to nearest motorway junction (km, straight line)",1.66,1.74,1.18,1.89,1.14,0.35
+y7 separate cycle paths within 2 km (km),19.0,18.0,4.6,23.9,21.0,3.0
+y7 roads tagged with a cycle lane within 2 km (km),0.1,0.1,0.7,14.7,20.2,0.0
+y8 train passengers per day,no data,no data,no data,no data,no data,no data
+y9 long-distance / regional services,not applicable (metro only in the OSM network used),not applicable (metro only in the OSM network used),not applicable (metro only in the OSM network used),not applicable (metro only in the OSM network used),not applicable (metro only in the OSM network used),not applicable (metro only in the OSM network used)
+y10 presence of train services,1,1,1,1,1,1

@@ -1,0 +1,2 @@
+case,draws,node_pct_median,node_pct_p05,place_pct_median,place_pct_p05,place_pct_p95,imbalance_median,imbalance_p05,imbalance_p95,rank_median,rank_p95,share_rank_le_5,share_same_quadrant
+Qianhaiwan,5000,98.9,92.9,14.6,10.5,41.3,82.9,54.1,88.1,2.0,16.0,0.813,0.969

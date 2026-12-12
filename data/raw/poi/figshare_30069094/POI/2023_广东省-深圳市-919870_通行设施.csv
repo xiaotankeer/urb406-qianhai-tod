@@ -1,0 +1,2 @@
+﻿id,name,type,typecode,address,location,tel,pcode,pname,citycode,cityname,adcode,adname,gridcode,distance,business_area,timestamp,biz_ext,行业大类,行业中类,行业小类,wgs84_经度,wgs84_纬度
+3d014c58-5969-34fd-bec9-428cf0872ab1,深圳北站(B进站口),通行设施;建筑物门;建筑物门,991000,玉龙路辅路与致远中路交叉口北260米,"114.028275,22.608320",[],440000,广东省,755,深圳市,440309,龙华区,3314702220,651,[],2023-04-29 12:04:37,"{""rating"": [], ""cost"": []}",通行设施,建筑物门,建筑物门,114.02320774406262,22.6110974097954

@@ -1,0 +1,24 @@
+indicator,dimension,unit,Qianhaiwan,Liyumen,Futian,Shenzhen North,Hongshan,Chegongmiao,source,method
+metro_lines,Node,lines,3,1,3,3,2,4,OpenStreetMap (Overpass),在站点 400 m 内有停靠点的地铁线路关系，按线路编号去重；贯通运营的编号（如 2;8）算一条线
+metro_line_refs,Node,-,1 / 5 / 11,1,2&8 / 3 / 11,4 / 5 / 6,4 / 6,1 / 7 / 9 / 11,OpenStreetMap (Overpass),上一行对应的线路编号
+bus_stops,Node,count,8,12,15,4,10,12,OpenStreetMap (Overpass),影响范围内 highway=bus_stop 节点数
+bus_routes,Node,routes,6,5,4,6,2,9,OpenStreetMap (Overpass),经过影响范围内公交站的公交线路关系，按编号去重（没有编号的按起讫点去重）
+population,Place,persons,1143,5545,29252,8354,4823,26109,WorldPop 2020,Σ 像元人口 × 像元被影响范围覆盖的面积比例
+population_density,Place,persons/ha,14.5,70.6,372.5,106.4,61.4,332.4,WorldPop 2020,人口 / 影响范围面积
+buildings,Place,count,15,92,59,13,103,77,OpenStreetMap (Overpass),与影响范围相交的地面建筑面数（不含地下结构、在建、顶棚）
+buildings_excluded,Place,count,38,34,33,43,14,19,OpenStreetMap (Overpass),下载范围内被排除的地下结构、在建、顶棚要素数
+tall_buildings,Place,count,6,24,18,3,19,12,OpenStreetMap (Overpass),已建成的地面建筑里，标注高度 ≥ 100 m 或层数 ≥ 30 的栋数（只数得到带标签的，是下限）
+tallest_tagged_m,Place,m,268,292,246,258,200,273,OpenStreetMap (Overpass),已建成的地面建筑里标注的最大高度（没有高度标签的建筑不参与）
+building_coverage,Place,ratio,0.046,0.352,0.188,0.239,0.164,0.148,OpenStreetMap (Overpass),建筑基底面的并集（裁到影响范围内）面积 / 影响范围面积
+levels_tag_share,Place,ratio,0.33,0.8,0.63,0.86,0.25,0.49,OpenStreetMap (Overpass),有 building:levels 标签的建筑基底面并集面积 / 全部建筑基底面并集面积
+gfa_tagged,Place,m2,396109,1880306,2823739,1011671,818595,1338602,OpenStreetMap (Overpass),Σ 基底面积 × 层数，只算有层数标签的建筑；面重叠处只算层数最多的那个（下限，不补缺）
+gfa_density_tagged,Place,m2/ha,5044,23941,35954,12881,10423,17044,OpenStreetMap (Overpass),上一行 / 影响范围面积
+far_gross_tagged,Place,ratio,0.5,2.39,3.6,1.29,1.04,1.7,OpenStreetMap (Overpass),上上行 / 影响范围面积（毛容积率下限，分母含道路、绿地、水面）
+poi,Place,count,3,31,35,22,99,47,OpenStreetMap (Overpass),amenity（去掉街道家具和停车设施）、shop、office、tourism 要素数
+poi_density,Place,POIs/ha,0.04,0.39,0.45,0.28,1.26,0.6,OpenStreetMap (Overpass),上一行 / 影响范围面积
+landuse_mapped_share,Place,ratio,0.41,0.63,0.39,0.51,0.54,0.52,OpenStreetMap (Overpass),有 landuse 面覆盖的面积 / 影响范围面积
+landuse_entropy,Place,index 0-1,0.43,0.58,0.31,0.55,0.63,0.72,OpenStreetMap (Overpass),−Σ p ln p / ln 7，p 为 7 个用地大类在已标注用地中的面积比例
+walk_network_density,Place,km/km2,34.0,26.0,34.7,22.2,33.7,33.0,OpenStreetMap (Overpass),可步行道路（去掉高速、快速路、在建、禁行）在影响范围内的长度 / 面积
+intersection_density,Place,per km2,31.8,34.4,50.9,14.0,38.2,35.7,OpenStreetMap (Overpass),机动车街道网络上连接 ≥ 3 个方向的节点，相距 30 m 以内的并成一个路口；路口数 / 面积
+shed_start_nodes,Place,count,53,31,169,27,80,105,OpenStreetMap (Overpass),步行可达分析的出发节点数（站点 150 m 内的路网节点；没有则取最近的一个）
+pedestrian_shed_ratio,Place,ratio,0.44,0.52,0.8,0.46,0.59,0.68,OpenStreetMap (Overpass),从站点沿步行路网 500 m 内可达的路段（路段在 500 m 处截断）外扩 50 m 的面积 / 影响范围面积

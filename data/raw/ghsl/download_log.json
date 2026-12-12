@@ -1,0 +1,212 @@
+{
+ "S": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-11-19T21:15:54+00:00",
+  "zip_bytes": 20376976,
+  "tile_id": "R7_C29",
+  "tile_file": "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.tif",
+  "tile_bounds_left_bottom_right_top": [
+   9959000.0,
+   2000000.0,
+   10959000.0,
+   3000000.0
+  ],
+  "product": "GHS-BUILT-S",
+  "epoch": 2020,
+  "release": "R2023A",
+  "crs": "ESRI:54009",
+  "resolution_m": [
+   100.0,
+   100.0
+  ],
+  "dtype": "uint16",
+  "nodata": 65535.0,
+  "units": "m2 built-up surface per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ],
+  "window_shape_rows_cols": [
+   601,
+   1201
+  ],
+  "window_file": "shenzhen_GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_R7_C29.tif",
+  "zip_kept": true
+ },
+ "S_NRES": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_NRES_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_NRES_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-11-19T21:15:56+00:00",
+  "zip_bytes": 2600296,
+  "tile_id": "R7_C29",
+  "tile_file": "GHS_BUILT_S_NRES_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.tif",
+  "tile_bounds_left_bottom_right_top": [
+   9959000.0,
+   2000000.0,
+   10959000.0,
+   3000000.0
+  ],
+  "product": "GHS-BUILT-S NRES",
+  "epoch": 2020,
+  "release": "R2023A",
+  "crs": "ESRI:54009",
+  "resolution_m": [
+   100.0,
+   100.0
+  ],
+  "dtype": "uint16",
+  "nodata": 65535.0,
+  "units": "m2 non-residential built-up surface per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ],
+  "window_shape_rows_cols": [
+   601,
+   1201
+  ],
+  "window_file": "shenzhen_GHS_BUILT_S_NRES_E2020_GLOBE_R2023A_54009_100_R7_C29.tif",
+  "zip_kept": true
+ },
+ "V": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_V_GLOBE_R2023A/GHS_BUILT_V_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_V_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-11-19T21:16:02+00:00",
+  "zip_bytes": 25565658,
+  "tile_id": "R7_C29",
+  "tile_file": "GHS_BUILT_V_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.tif",
+  "tile_bounds_left_bottom_right_top": [
+   9959000.0,
+   2000000.0,
+   10959000.0,
+   3000000.0
+  ],
+  "product": "GHS-BUILT-V",
+  "epoch": 2020,
+  "release": "R2023A",
+  "crs": "ESRI:54009",
+  "resolution_m": [
+   100.0,
+   100.0
+  ],
+  "dtype": "uint32",
+  "nodata": 4294967295.0,
+  "units": "m3 built volume per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ],
+  "window_shape_rows_cols": [
+   601,
+   1201
+  ],
+  "window_file": "shenzhen_GHS_BUILT_V_E2020_GLOBE_R2023A_54009_100_R7_C29.tif",
+  "zip_kept": true
+ },
+ "V_NRES": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_V_GLOBE_R2023A/GHS_BUILT_V_NRES_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_V_NRES_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-11-19T21:16:03+00:00",
+  "zip_bytes": 3067878,
+  "tile_id": "R7_C29",
+  "tile_file": "GHS_BUILT_V_NRES_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C29.tif",
+  "tile_bounds_left_bottom_right_top": [
+   9959000.0,
+   2000000.0,
+   10959000.0,
+   3000000.0
+  ],
+  "product": "GHS-BUILT-V NRES",
+  "epoch": 2020,
+  "release": "R2023A",
+  "crs": "ESRI:54009",
+  "resolution_m": [
+   100.0,
+   100.0
+  ],
+  "dtype": "uint32",
+  "nodata": 4294967295.0,
+  "units": "m3 non-residential built volume per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ],
+  "window_shape_rows_cols": [
+   601,
+   1201
+  ],
+  "window_file": "shenzhen_GHS_BUILT_V_NRES_E2020_GLOBE_R2023A_54009_100_R7_C29.tif",
+  "zip_kept": true
+ },
+ "ANBH": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_H_GLOBE_R2023A/GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-11-19T21:16:11+00:00",
+  "zip_bytes": 20667752,
+  "tile_id": "R7_C29",
+  "tile_file": "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C29.tif",
+  "tile_bounds_left_bottom_right_top": [
+   9959000.0,
+   2000000.0,
+   10959000.0,
+   3000000.0
+  ],
+  "product": "GHS-BUILT-H ANBH",
+  "epoch": 2018,
+  "release": "R2023A",
+  "crs": "ESRI:54009",
+  "resolution_m": [
+   100.0,
+   100.0
+  ],
+  "dtype": "float32",
+  "nodata": -1.0,
+  "units": "m, average net building height of the cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ],
+  "window_shape_rows_cols": [
+   601,
+   1201
+  ],
+  "window_file": "shenzhen_GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_R7_C29.tif",
+  "zip_kept": true
+ },
+ "V_2010": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_V_GLOBE_R2023A/GHS_BUILT_V_E2010_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_V_E2010_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-12-07T08:40:21+00:00",
+  "zip_bytes": 22062048,
+  "product": "GHS-BUILT-V",
+  "epoch": 2010,
+  "release": "R2023A",
+  "units": "m3 built volume per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ]
+ },
+ "V_2015": {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_V_GLOBE_R2023A/GHS_BUILT_V_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_V_E2015_GLOBE_R2023A_54009_100_V1_0_R7_C29.zip",
+  "downloaded_utc": "2026-12-07T08:40:22+00:00",
+  "zip_bytes": 23998812,
+  "product": "GHS-BUILT-V",
+  "epoch": 2015,
+  "release": "R2023A",
+  "units": "m3 built volume per 100 m cell",
+  "window_bbox_south_west_north_east": [
+   22.4,
+   113.7,
+   22.9,
+   114.7
+  ]
+ }
+}

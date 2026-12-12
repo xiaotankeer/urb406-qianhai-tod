@@ -1,0 +1,3 @@
+origin,lines,stations_in_network,within_5_stops,within_5_stops_share,within_10_stops,within_10_stops_share,within_15_stops,within_15_stops_share,within_20_stops,within_20_stops_share,max_stops_to_any_station
+Qianhaiwan,1 / 5 / 11,351,67,0.19,183,0.52,258,0.74,312,0.89,26
+Liyumen,1,351,48,0.14,163,0.47,248,0.71,301,0.86,27

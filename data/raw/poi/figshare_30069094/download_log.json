@@ -1,0 +1,226 @@
+{
+  "dataset": {
+    "title": "project_data.zip",
+    "doi": "10.6084/m9.figshare.30069094.v1",
+    "landing_page": "https://figshare.com/articles/dataset/project_data_zip/30069094",
+    "api_record": "https://api.figshare.com/v2/articles/30069094",
+    "authors_as_listed": [
+      "cai cai"
+    ],
+    "published_date": "2025-09-07T01:31:23Z",
+    "version": 1,
+    "description_verbatim": "Shenzhen POI data / Shenzhen street view(part) / Shenzhen remoting sensing(part) / Shenzhen urban village boundary / Shenzhen boundary",
+    "licence_as_stated_on_record": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "quoted_from": "https://api.figshare.com/v2/articles/30069094 (field \"license\")"
+    }
+  },
+  "download": {
+    "url": "https://ndownloader.figshare.com/files/57720445",
+    "file": "project_data.zip",
+    "downloaded_utc": "2026-11-20T13:35:03Z",
+    "bytes": 428771538,
+    "sha256": "035e6876bf1d9bb102b4b07fc117e587fa004535343ee69d5be03a8bb5733296",
+    "md5_computed": "b67f00c80dc8e9c389d438144d56c323",
+    "md5_supplied_by_figshare": "b67f00c80dc8e9c389d438144d56c323",
+    "access": "direct anonymous HTTPS download, no login"
+  },
+  "extraction": {
+    "note": "POI/*.csv are byte-for-byte copies of the 22 members under project_data/POI/ in project_data.zip (file names decoded from UTF-8). Other zip members (992 remote_sensing .tif, 993 street_view files, Shenzhen_boundary, urban_village_boundary) were left inside the zip and not extracted.",
+    "files": [
+      {
+        "path": "POI/2023_广东省-深圳市-919870_交通设施服务.csv",
+        "bytes": 20516514,
+        "sha256": "8600aec9c7e737cf0ea4083c5b0debed34e2c306dfcf113f8b08f0a573c7babb",
+        "records": 52205
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_住宿服务.csv",
+        "bytes": 11559125,
+        "sha256": "5eecd2a622d2735d2642c34b814250ca5fbc4e082930d177a1fd19c0b0ceda1b",
+        "records": 24591
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_体育休闲服务.csv",
+        "bytes": 7968459,
+        "sha256": "c61bd1b50f5aaf9b8f3a9ebaa8b165f6dbb61345e7fce37c6bbc2a5287ba521f",
+        "records": 19627
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_公共设施.csv",
+        "bytes": 2699956,
+        "sha256": "87160939bd3f6973a1a70634794352ef57f44c6c7408cde8f4e1061c81aa804e",
+        "records": 7247
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_公司企业.csv",
+        "bytes": 56339677,
+        "sha256": "9aba16c5a4bd408f1def7b9eacca50d1f36d4a289a1dc0270643782d92e32e09",
+        "records": 154352
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_医疗保健服务.csv",
+        "bytes": 10302890,
+        "sha256": "a7545d8cbe47022d40664f32f1c3ddaa94fa94365235d435a1d0fcce3a5fe40a",
+        "records": 25129
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_商务住宅.csv",
+        "bytes": 11444699,
+        "sha256": "6aff10600a5b7ff22e00ce50cfe1b0346cd3cea222c7bb0a3b004756901f2171",
+        "records": 31166
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_地名地址信息.csv",
+        "bytes": 51611844,
+        "sha256": "be37f64f46e2572eff561893d7ebaf9ffe2acf5d14dd0b1f8b8fafeb7cf24db4",
+        "records": 142871
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_室内设施.csv",
+        "bytes": 5974450,
+        "sha256": "930ff4c865dc71b9d069ac53d17f1d7a6b6e9da1a9ae124af71ade9fa6a16e5b",
+        "records": 15584
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_摩托车服务.csv",
+        "bytes": 91189,
+        "sha256": "9f371a45f5d73b9cc39211ecd14e1966e9bd0c6a6e36c05cab574ceedd5add08",
+        "records": 224
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_政府机构及社会团体.csv",
+        "bytes": 10026872,
+        "sha256": "76f5237284e831fa6cf619353a0729100fee5ac82d8b4a296900976ad96f2a7b",
+        "records": 22669
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_汽车服务.csv",
+        "bytes": 7390118,
+        "sha256": "8e45b452477d665ddf1676c1ffd1da7c58ae84b6d64372870f32655dfc7c4bff",
+        "records": 18294
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_汽车维修.csv",
+        "bytes": 1488486,
+        "sha256": "fe0d8dd2ee7e4fb2bf1c859fbff3718e3e3fcf480abc2b4a7f46e7c6e0f04aca",
+        "records": 3749
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_汽车销售.csv",
+        "bytes": 1351799,
+        "sha256": "77d95231ed88aac6cf2c128fab6f57121d92cbdf23e23b27b1e61da8d0f3cbfa",
+        "records": 3309
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_生活服务.csv",
+        "bytes": 30931329,
+        "sha256": "c298e164d740f5b58ab4d1784a6c75517afa94755c80f62e5d39906acfca5674",
+        "records": 78772
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_科教文化服务.csv",
+        "bytes": 12908032,
+        "sha256": "8e1e462a2101064b7b46758b40c3e9b81d84e38c899f91b64a3afa588dd34aed",
+        "records": 32651
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_购物服务.csv",
+        "bytes": 48559041,
+        "sha256": "4587f89852c9414d982aeca395d45009a471b8f9f804cb8754367b4a14ff7c43",
+        "records": 121500
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_通行设施.csv",
+        "bytes": 584,
+        "sha256": "2081cb784cacc1a0004af3e807d5d43afc4da19f819971de4b386e3182fb3d11",
+        "records": 1
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_道路附属设施.csv",
+        "bytes": 61561,
+        "sha256": "569185a17d65a9e6170d71636fee830de0e8ed59b49c3695632662a4c647f976",
+        "records": 174
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_金融保险服务.csv",
+        "bytes": 3516541,
+        "sha256": "8661855274e5bb56ce26ca8fbf14d4fc5ba034b2ff8fd9b371f95533abaa3d6e",
+        "records": 8301
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_风景名胜.csv",
+        "bytes": 1895639,
+        "sha256": "b270e5da4843b6884eafde191732cb30afeaf9c67cb8bbee57347402aea748c4",
+        "records": 4665
+      },
+      {
+        "path": "POI/2023_广东省-深圳市-919870_餐饮服务.csv",
+        "bytes": 61957489,
+        "sha256": "9e12df5f272ff60ceb3fda99468cbde77324f07ba4dd90d4710af21c838e602d",
+        "records": 152789
+      }
+    ],
+    "total_records": 919870
+  },
+  "content_observed": {
+    "columns": [
+      "id",
+      "name",
+      "type",
+      "typecode",
+      "address",
+      "location",
+      "tel",
+      "pcode",
+      "pname",
+      "citycode",
+      "cityname",
+      "adcode",
+      "adname",
+      "gridcode",
+      "distance",
+      "business_area",
+      "timestamp",
+      "biz_ext",
+      "行业大类",
+      "行业中类",
+      "行业小类",
+      "wgs84_经度",
+      "wgs84_纬度"
+    ],
+    "timestamp_field_range": [
+      "2019-12-21 14:05:38",
+      "2023-06-04 18:33:29"
+    ],
+    "timestamp_note": "99.99% of records are dated 2022-06 to 2023-06; 68% dated 2023-03 to 2023-05",
+    "records_in_bbox_S22.40_W113.70_N22.90_E114.70": {
+      "raw_location": 919868,
+      "wgs84_columns": 919870
+    },
+    "duplicate_id": 0,
+    "duplicate_name_plus_location": 922,
+    "typecode_note": "typecode read as text has lost leading zeros (e.g. 50100 for Amap code 050100); 9,794+ records carry multiple codes separated by |"
+  },
+  "provenance_statements": [
+    {
+      "statement": "Shenzhen POI data",
+      "url": "https://figshare.com/articles/dataset/project_data_zip/30069094",
+      "note": "This is the ONLY description of the POI data on the figshare record. The record does NOT name the original provider, collection method or collection date."
+    },
+    {
+      "statement": "IEEE DataPort record \"Dataset for 'Beyond Where You Go'\" (doi:10.21227/s82j-tq66, author listed: Xu Yi, 2025-09-09) describes a dataset with the same folder structure and says POI data are 2021 for Beijing and 2023 for Shenzhen; it also does not name the POI provider. Whether it is the same deposit by the same person is NOT verified (login needed for its files).",
+      "url": "https://ieee-dataport.org/documents/dataset-beyond-where-you-go"
+    }
+  ],
+  "inferred_not_stated": {
+    "original_source": "Field names (typecode, gridcode, adcode, biz_ext, business_area, location as \"lon,lat\") and the 3-level type taxonomy match the Amap (高德) Web Service POI search schema; the source is therefore very probably Amap, but this is an inference from the file structure, not a statement by the depositor.",
+    "coordinate_system": "Not stated in the record. Empirically: \"location\" is GCJ-02; columns wgs84_经度/wgs84_纬度 equal the one-step eviltransform GCJ-02->WGS84 of \"location\" to < 1e-8 m. Validated against OSM (WGS84): 393 same-name pairs, median offset 606 m raw vs 14 m converted (p90 66 m).",
+    "year": "File names carry the prefix \"2023_\"; record timestamps end 2023-06-04. No statement of the snapshot date by the depositor."
+  },
+  "caveats": [
+    "CC BY 4.0 is the licence chosen by the figshare depositor. If the data were collected from Amap, the depositor's right to relicense them is not verified; Amap terms of service were not checked here.",
+    "No linked publication or README in the deposit."
+  ]
+}

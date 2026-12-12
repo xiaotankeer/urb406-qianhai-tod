@@ -1,0 +1,8 @@
+name,what,osm_element,osm_tag,area_ha,nearest_edge_qianhaiwan_m,centroid_qianhaiwan_m,share_within_500m_qianhaiwan,nearest_edge_liyumen_m,centroid_liyumen_m,share_within_500m_liyumen
+前海国际枢纽中心,前海枢纽上盖（在建）,way/775770565,landuse=construction,20.68,0,211,0.9,590,810,0.0
+前海站,城际铁路前海站（在建，地下）,way/1501439337,building=construction,4.39,49,194,0.94,720,845,0.0
+腾讯数码大厦,站东侧写字楼（对照）,way/775770564,landuse=commercial,2.64,64,161,1.0,547,667,0.0
+深圳地铁前海车辆段,前海车辆段,way/256665698,building=depot,33.63,763,1067,0.0,182,239,0.54
+龙海家园,车辆段上盖保障性住房,way/497373354,landuse=residential,13.17,763,852,0.0,182,457,0.53
+前海深港基金小镇,车辆段上盖产业园,way/775770568,landuse=commercial,7.88,973,1095,0.0,183,281,1.0
+前海时代,车辆段上盖商品住宅,way/497373355,landuse=residential,7.97,1230,1428,0.0,452,643,0.05

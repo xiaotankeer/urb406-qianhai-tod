@@ -1,0 +1,9 @@
+case,definition,area_ha,pop_density,built_share,poi_count,poi_density,poi_entropy,office_poi_density,far_gross_tagged,tall_buildings_completed,construction_land_share,metro_entrances,node_index,node_pct,place_index,place_pct,imbalance,imbalance_rank_of_351,below_balance_line,standardised_against
+Qianhaiwan,station_500,78.5,14.5,0.1,42,0.53,0.649,0.28,0.5,6,0.248,4,0.729,98.9,0.266,3.1,95.8,1,False,351 station circles of 500 m
+Qianhaiwan,station_800,201.1,30.2,0.093,412,2.05,0.717,0.36,0.92,28,0.12,5,0.729,98.9,0.323,5.1,93.8,1,False,351 station circles of 800 m
+Qianhaiwan,project_500,203.3,19.3,0.094,682,3.35,0.796,0.7,1.19,29,0.112,5,0.729,98.9,0.395,8.3,90.6,1,False,351 station circles of 500 m
+Qianhaiwan,project_800,388.3,38.9,0.096,1066,2.75,0.824,0.59,1.13,53,0.088,7,0.729,98.9,0.414,8.3,90.6,1,False,351 station circles of 800 m
+Liyumen,station_500,78.5,70.6,0.226,656,8.35,0.773,1.86,2.39,24,0.056,1,0.369,71.5,0.523,21.1,50.4,28,True,351 station circles of 500 m
+Liyumen,station_800,201.1,97.6,0.211,1035,5.15,0.828,1.0,2.22,49,0.11,4,0.369,71.5,0.548,26.0,45.5,32,True,351 station circles of 800 m
+Liyumen,project_500,315.0,121.4,0.16,1179,3.74,0.854,0.68,1.46,57,0.069,1,0.369,71.5,0.525,21.7,49.8,28,True,351 station circles of 500 m
+Liyumen,project_800,556.6,128.7,0.166,2333,4.19,0.88,0.68,1.24,74,0.067,8,0.369,71.5,0.567,30.8,40.7,42,True,351 station circles of 800 m

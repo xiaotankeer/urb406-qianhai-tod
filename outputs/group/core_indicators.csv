@@ -1,0 +1,10 @@
+case,dimension,indicator,unit_of_value,value,network_median,percentile
+Qianhaiwan,Node,lines,station,3.0,1.0,98.1
+Qianhaiwan,Node,directions,station,6.0,2.0,98.9
+Qianhaiwan,Node,reach_5,station,67.0,24.0,93.9
+Qianhaiwan,Node,closeness_km,station,24.64,25.37,55.1
+Qianhaiwan,Place,pop_density,study area,88.6,195.5,16.5
+Qianhaiwan,Place,built_share,study area,0.137,0.287,8.7
+Qianhaiwan,Place,poi_per_78ha,study area,216.472,718.0,13.4
+Qianhaiwan,Place,poi_entropy,study area,0.863,0.798,88.0
+Qianhaiwan,Node,node_rank,station,5.0,,

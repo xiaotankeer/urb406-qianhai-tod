@@ -1,0 +1,191 @@
+{
+ "osm/Qianhaiwan/station.json": {
+  "downloaded_utc": "2026-11-19T20:55:07+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:53:50Z",
+  "n_elements": 1,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"前海湾\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Qianhaiwan/features.json": {
+  "downloaded_utc": "2026-11-19T20:55:52+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:54:50Z",
+  "n_elements": 2432,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.5403059,113.8927681);\n  way[\"building\"](around:1500,22.5403059,113.8927681);\n  relation[\"building\"](around:1500,22.5403059,113.8927681);\n  way[\"landuse\"](around:1500,22.5403059,113.8927681);\n  relation[\"landuse\"](around:1500,22.5403059,113.8927681);\n  nwr[\"amenity\"](around:1500,22.5403059,113.8927681);\n  nwr[\"shop\"](around:1500,22.5403059,113.8927681);\n  nwr[\"office\"](around:1500,22.5403059,113.8927681);\n  nwr[\"tourism\"](around:1500,22.5403059,113.8927681);\n  nwr[\"leisure\"](around:1500,22.5403059,113.8927681);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.5403059,113.8927681);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.5403059,113.8927681);\n);\nout body geom;"
+ },
+ "osm/Qianhaiwan/routes.json": {
+  "downloaded_utc": "2026-11-19T20:56:47+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:54:50Z",
+  "n_elements": 17,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.5403059,113.8927681)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.5403059,113.8927681)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/Futian/station.json": {
+  "downloaded_utc": "2026-11-19T20:58:32+00:00",
+  "endpoint": "https://z.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:56:49Z",
+  "n_elements": 1,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"福田\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Futian/features.json": {
+  "downloaded_utc": "2026-11-19T20:59:17+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:57:49Z",
+  "n_elements": 2859,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.5427538,114.0482367);\n  way[\"building\"](around:1500,22.5427538,114.0482367);\n  relation[\"building\"](around:1500,22.5427538,114.0482367);\n  way[\"landuse\"](around:1500,22.5427538,114.0482367);\n  relation[\"landuse\"](around:1500,22.5427538,114.0482367);\n  nwr[\"amenity\"](around:1500,22.5427538,114.0482367);\n  nwr[\"shop\"](around:1500,22.5427538,114.0482367);\n  nwr[\"office\"](around:1500,22.5427538,114.0482367);\n  nwr[\"tourism\"](around:1500,22.5427538,114.0482367);\n  nwr[\"leisure\"](around:1500,22.5427538,114.0482367);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.5427538,114.0482367);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.5427538,114.0482367);\n);\nout body geom;"
+ },
+ "osm/Futian/routes.json": {
+  "downloaded_utc": "2026-11-19T21:00:58+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T20:59:53Z",
+  "n_elements": 18,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.5427538,114.0482367)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.5427538,114.0482367)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/Shenzhen_North/station.json": {
+  "downloaded_utc": "2026-11-19T21:02:09+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:00:57Z",
+  "n_elements": 3,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"深圳北站\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Shenzhen_North/features.json": {
+  "downloaded_utc": "2026-11-19T21:03:05+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:01:59Z",
+  "n_elements": 2427,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.6131866,114.0253347);\n  way[\"building\"](around:1500,22.6131866,114.0253347);\n  relation[\"building\"](around:1500,22.6131866,114.0253347);\n  way[\"landuse\"](around:1500,22.6131866,114.0253347);\n  relation[\"landuse\"](around:1500,22.6131866,114.0253347);\n  nwr[\"amenity\"](around:1500,22.6131866,114.0253347);\n  nwr[\"shop\"](around:1500,22.6131866,114.0253347);\n  nwr[\"office\"](around:1500,22.6131866,114.0253347);\n  nwr[\"tourism\"](around:1500,22.6131866,114.0253347);\n  nwr[\"leisure\"](around:1500,22.6131866,114.0253347);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.6131866,114.0253347);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.6131866,114.0253347);\n);\nout body geom;"
+ },
+ "osm/Shenzhen_North/routes.json": {
+  "downloaded_utc": "2026-11-19T21:03:49+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:01:59Z",
+  "n_elements": 14,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.6131866,114.0253347)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.6131866,114.0253347)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/Hongshan/station.json": {
+  "downloaded_utc": "2026-11-19T21:04:33+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:03:01Z",
+  "n_elements": 2,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"红山\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Hongshan/features.json": {
+  "downloaded_utc": "2026-11-19T21:05:16+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:04:06Z",
+  "n_elements": 2704,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.6245476,114.0183274);\n  way[\"building\"](around:1500,22.6245476,114.0183274);\n  relation[\"building\"](around:1500,22.6245476,114.0183274);\n  way[\"landuse\"](around:1500,22.6245476,114.0183274);\n  relation[\"landuse\"](around:1500,22.6245476,114.0183274);\n  nwr[\"amenity\"](around:1500,22.6245476,114.0183274);\n  nwr[\"shop\"](around:1500,22.6245476,114.0183274);\n  nwr[\"office\"](around:1500,22.6245476,114.0183274);\n  nwr[\"tourism\"](around:1500,22.6245476,114.0183274);\n  nwr[\"leisure\"](around:1500,22.6245476,114.0183274);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.6245476,114.0183274);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.6245476,114.0183274);\n);\nout body geom;"
+ },
+ "osm/Hongshan/routes.json": {
+  "downloaded_utc": "2026-11-19T21:07:15+00:00",
+  "endpoint": "https://z.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:06:04Z",
+  "n_elements": 7,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.6245476,114.0183274)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.6245476,114.0183274)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/Chegongmiao/station.json": {
+  "downloaded_utc": "2026-11-19T21:08:00+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:07:06Z",
+  "n_elements": 1,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"车公庙\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Chegongmiao/features.json": {
+  "downloaded_utc": "2026-11-19T21:08:38+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:07:06Z",
+  "n_elements": 3195,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.5388378,114.0226605);\n  way[\"building\"](around:1500,22.5388378,114.0226605);\n  relation[\"building\"](around:1500,22.5388378,114.0226605);\n  way[\"landuse\"](around:1500,22.5388378,114.0226605);\n  relation[\"landuse\"](around:1500,22.5388378,114.0226605);\n  nwr[\"amenity\"](around:1500,22.5388378,114.0226605);\n  nwr[\"shop\"](around:1500,22.5388378,114.0226605);\n  nwr[\"office\"](around:1500,22.5388378,114.0226605);\n  nwr[\"tourism\"](around:1500,22.5388378,114.0226605);\n  nwr[\"leisure\"](around:1500,22.5388378,114.0226605);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.5388378,114.0226605);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.5388378,114.0226605);\n);\nout body geom;"
+ },
+ "osm/Chegongmiao/routes.json": {
+  "downloaded_utc": "2026-11-19T21:09:16+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:08:06Z",
+  "n_elements": 27,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.5388378,114.0226605)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.5388378,114.0226605)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/Liyumen/station.json": {
+  "downloaded_utc": "2026-11-19T21:20:07+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:18:15Z",
+  "n_elements": 1,
+  "query": "[out:json][timeout:120];\nnode[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"=\"鲤鱼门\"](22.4,113.7,22.9,114.7);\nout body;"
+ },
+ "osm/Liyumen/features.json": {
+  "downloaded_utc": "2026-11-19T21:21:12+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:19:18Z",
+  "n_elements": 2502,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](around:1500,22.5350655,113.8985018);\n  way[\"building\"](around:1500,22.5350655,113.8985018);\n  relation[\"building\"](around:1500,22.5350655,113.8985018);\n  way[\"landuse\"](around:1500,22.5350655,113.8985018);\n  relation[\"landuse\"](around:1500,22.5350655,113.8985018);\n  nwr[\"amenity\"](around:1500,22.5350655,113.8985018);\n  nwr[\"shop\"](around:1500,22.5350655,113.8985018);\n  nwr[\"office\"](around:1500,22.5350655,113.8985018);\n  nwr[\"tourism\"](around:1500,22.5350655,113.8985018);\n  nwr[\"leisure\"](around:1500,22.5350655,113.8985018);\n  node[\"highway\"=\"bus_stop\"](around:1500,22.5350655,113.8985018);\n  node[\"railway\"=\"subway_entrance\"](around:1500,22.5350655,113.8985018);\n);\nout body geom;"
+ },
+ "osm/Liyumen/routes.json": {
+  "downloaded_utc": "2026-11-19T21:21:50+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-19T21:20:21Z",
+  "n_elements": 10,
+  "query": "[out:json][timeout:300];\nnode[\"railway\"~\"^(stop|station)$\"](around:400,22.5350655,113.8985018)->.metro;\nrel(bn.metro)[\"route\"~\"^(subway|light_rail)$\"];\nout tags;\nnode[\"highway\"=\"bus_stop\"](around:500,22.5350655,113.8985018)->.bus;\nrel(bn.bus)[\"route\"=\"bus\"];\nout tags;"
+ },
+ "osm/network/routes_and_stops.json": {
+  "downloaded_utc": "2026-11-20T13:15:03+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-20T13:13:05Z",
+  "n_elements": 1294,
+  "query": "[out:json][timeout:300];\nrelation[\"route\"~\"^(subway|light_rail)$\"](22.4,113.7,22.9,114.7)->.r;\n.r out body;\nnode(r.r);\nout body;"
+ },
+ "osm/study_area/features.json": {
+  "downloaded_utc": "2026-12-03T18:29:29+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-03T18:28:30Z",
+  "n_elements": 4009,
+  "query": "[out:json][timeout:300];\n(\n  way[\"highway\"](22.516765,113.879058,22.554693,113.912760);\n  way[\"building\"](22.516765,113.879058,22.554693,113.912760);\n  relation[\"building\"](22.516765,113.879058,22.554693,113.912760);\n  way[\"landuse\"=\"construction\"](22.516765,113.879058,22.554693,113.912760);\n  node[\"railway\"=\"subway_entrance\"](22.516765,113.879058,22.554693,113.912760);\n  node[\"railway\"=\"station\"][\"station\"=\"subway\"](22.516765,113.879058,22.554693,113.912760);\n);\nout body geom;"
+ },
+ "osm/node_extra/motorway_junctions.json": {
+  "downloaded_utc": "2026-12-06T21:49:53+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:48:51Z",
+  "n_elements": 645,
+  "query": "[out:json][timeout:120];node[\"highway\"=\"motorway_junction\"](22.4,113.7,22.9,114.7);out body;"
+ },
+ "osm/node_extra/cycleways_Qianhaiwan.json": {
+  "downloaded_utc": "2026-12-06T21:50:38+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:49:46Z",
+  "n_elements": 139,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.540306,113.892768);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.540306,113.892768);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.540306,113.892768);\n);\nout body geom;"
+ },
+ "osm/node_extra/cycleways_Liyumen.json": {
+  "downloaded_utc": "2026-12-06T21:51:16+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:49:46Z",
+  "n_elements": 131,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.535066,113.898502);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.535066,113.898502);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.535066,113.898502);\n);\nout body geom;"
+ },
+ "osm/node_extra/cycleways_Futian.json": {
+  "downloaded_utc": "2026-12-06T21:51:58+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:50:51Z",
+  "n_elements": 40,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.542754,114.048237);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.542754,114.048237);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.542754,114.048237);\n);\nout body geom;"
+ },
+ "osm/node_extra/cycleways_Shenzhen_North.json": {
+  "downloaded_utc": "2026-12-06T21:53:11+00:00",
+  "endpoint": "https://z.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:51:55Z",
+  "n_elements": 524,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.613187,114.025335);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.613187,114.025335);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.613187,114.025335);\n);\nout body geom;"
+ },
+ "osm/node_extra/cycleways_Hongshan.json": {
+  "downloaded_utc": "2026-12-06T21:53:55+00:00",
+  "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:52:57Z",
+  "n_elements": 595,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.624548,114.018327);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.624548,114.018327);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.624548,114.018327);\n);\nout body geom;"
+ },
+ "osm/node_extra/cycleways_Chegongmiao.json": {
+  "downloaded_utc": "2026-12-06T21:54:27+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-12-06T21:52:57Z",
+  "n_elements": 4,
+  "query": "[out:json][timeout:180];\n(\n  way[\"highway\"=\"cycleway\"](around:2200,22.538838,114.022661);\n  way[\"highway\"~\"^(path|footway|pedestrian)$\"][\"bicycle\"=\"designated\"](around:2200,22.538838,114.022661);\n  way[\"highway\"][~\"^cycleway(:left|:right|:both)?$\"~\".\"](around:2200,22.538838,114.022661);\n);\nout body geom;"
+ }
+}

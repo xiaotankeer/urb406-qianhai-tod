@@ -1,0 +1,19 @@
+origin,destination,destination_cn,what,stops,network_km,min_transfers
+Qianhaiwan,Airport,机场,Shenzhen Bao'an airport,3,12.9,0
+Qianhaiwan,Futian,福田,Futian CBD; high-speed rail station,5,16.5,0
+Qianhaiwan,Chegongmiao,车公庙,"four-line interchange, office district",4,13.8,0
+Qianhaiwan,Shenzhen North,深圳北站,main high-speed rail hub,11,19.0,0
+Qianhaiwan,Luohu,罗湖,Luohu border crossing and Shenzhen railway station,12,24.8,0
+Qianhaiwan,Futian Checkpoint,福田口岸,border crossing to Hong Kong,9,19.6,1
+Qianhaiwan,Shenzhen Bay Port,深圳湾口岸,border crossing to Hong Kong,4,7.0,1
+Qianhaiwan,Houhai,后海,Nanshan commercial centre,2,5.1,0
+Qianhaiwan,Bao'an Center,宝安中心,Bao'an district centre,2,2.3,0
+Liyumen,Airport,机场,Shenzhen Bao'an airport,4,13.7,1
+Liyumen,Futian,福田,Futian CBD; high-speed rail station,6,15.7,1
+Liyumen,Chegongmiao,车公庙,"four-line interchange, office district",5,13.0,0
+Liyumen,Shenzhen North,深圳北站,main high-speed rail hub,12,18.9,1
+Liyumen,Luohu,罗湖,Luohu border crossing and Shenzhen railway station,13,24.0,0
+Liyumen,Futian Checkpoint,福田口岸,border crossing to Hong Kong,10,18.8,1
+Liyumen,Shenzhen Bay Port,深圳湾口岸,border crossing to Hong Kong,5,7.0,1
+Liyumen,Houhai,后海,Nanshan commercial centre,3,5.2,1
+Liyumen,Bao'an Center,宝安中心,Bao'an district centre,3,3.1,0
